@@ -10,19 +10,19 @@
  </g>
 </defs>
 <g font-family="Segoe Print,Comic Sans MS,cursive" font-size="15" text-anchor="middle" fill="currentColor">
- <g color="#90d5c6" opacity=".48" transform="translate(18 18) rotate(-9 27 20)"><use href="#key"/><text x="27" y="22">Esc</text></g>
- <g color="#f0c68a" opacity=".44" transform="translate(151 24) rotate(7)"><use href="#wide"/><text x="48" y="22">Enter ↵</text></g>
- <g color="#8edbd1" opacity=".46" transform="translate(341 9) rotate(-7)"><use href="#key"/><text x="27" y="22">Ctrl</text><text x="60" y="24">+</text><g transform="translate(70 1)"><use href="#key"/><text x="27" y="22">Z</text></g></g>
- <g color="#e8cda0" opacity=".42" transform="translate(73 112) rotate(8)"><use href="#key"/><text x="27" y="22">⌘</text></g>
- <g color="#8edbd1" opacity=".48" transform="translate(215 98) rotate(-8)"><use href="#key"/><text x="27" y="22">W</text><g transform="translate(-45 42)"><use href="#key"/><text x="27" y="22">A</text></g><g transform="translate(0 42)"><use href="#key"/><text x="27" y="22">S</text></g><g transform="translate(45 42)"><use href="#key"/><text x="27" y="22">D</text></g></g>
- <g color="#f0c68a" opacity=".43" transform="translate(398 115) rotate(12)"><use href="#wide"/><text x="48" y="22">Caps Lock</text></g>
- <g color="#90d5c6" opacity=".47" transform="translate(13 220) rotate(-10)"><use href="#key"/><text x="27" y="22">Ctrl</text><text x="61" y="23">+</text><g transform="translate(70 0)"><use href="#key"/><text x="27" y="22">C</text></g></g>
- <g color="#f0c68a" opacity=".43" transform="translate(185 232) rotate(8)"><use href="#key"/><text x="27" y="22">↑</text><g transform="translate(-45 42)"><use href="#key"/><text x="27" y="22">←</text></g><g transform="translate(0 42)"><use href="#key"/><text x="27" y="22">↓</text></g><g transform="translate(45 42)"><use href="#key"/><text x="27" y="22">→</text></g></g>
- <g color="#90d5c6" opacity=".48" transform="translate(373 224) rotate(-8)"><use href="#wide"/><text x="48" y="22">Shift</text></g>
- <g color="#e8cda0" opacity=".43" transform="translate(45 350) rotate(7)"><use href="#wide"/><text x="48" y="22">Space</text></g>
- <g color="#90d5c6" opacity=".46" transform="translate(248 365) rotate(-9)"><use href="#key"/><text x="27" y="22">Ctrl</text><text x="61" y="23">+</text><g transform="translate(70 0)"><use href="#key"/><text x="27" y="22">S</text></g></g>
- <g color="#e8cda0" opacity=".42" transform="translate(435 345) rotate(13)"><use href="#key"/><text x="27" y="22">Tab</text></g>
+ <g color="#76532d" opacity=".48" transform="translate(18 18) rotate(-9 27 20)"><use href="#key"/><text x="27" y="22">Esc</text></g>
+ <g color="#fff3d8" opacity=".44" transform="translate(151 24) rotate(7)"><use href="#wide"/><text x="48" y="22">Enter ↵</text></g>
+ <g color="#805b35" opacity=".46" transform="translate(341 9) rotate(-7)"><use href="#key"/><text x="27" y="22">Ctrl</text><text x="60" y="24">+</text><g transform="translate(70 1)"><use href="#key"/><text x="27" y="22">Z</text></g></g>
+ <g color="#fff5df" opacity=".42" transform="translate(73 112) rotate(8)"><use href="#key"/><text x="27" y="22">⌘</text></g>
+ <g color="#805b35" opacity=".48" transform="translate(215 98) rotate(-8)"><use href="#key"/><text x="27" y="22">W</text><g transform="translate(-45 42)"><use href="#key"/><text x="27" y="22">A</text></g><g transform="translate(0 42)"><use href="#key"/><text x="27" y="22">S</text></g><g transform="translate(45 42)"><use href="#key"/><text x="27" y="22">D</text></g></g>
+ <g color="#fff3d8" opacity=".43" transform="translate(398 115) rotate(12)"><use href="#wide"/><text x="48" y="22">Caps Lock</text></g>
+ <g color="#76532d" opacity=".47" transform="translate(13 220) rotate(-10)"><use href="#key"/><text x="27" y="22">Ctrl</text><text x="61" y="23">+</text><g transform="translate(70 0)"><use href="#key"/><text x="27" y="22">C</text></g></g>
+ <g color="#fff3d8" opacity=".43" transform="translate(185 232) rotate(8)"><use href="#key"/><text x="27" y="22">↑</text><g transform="translate(-45 42)"><use href="#key"/><text x="27" y="22">←</text></g><g transform="translate(0 42)"><use href="#key"/><text x="27" y="22">↓</text></g><g transform="translate(45 42)"><use href="#key"/><text x="27" y="22">→</text></g></g>
+ <g color="#76532d" opacity=".48" transform="translate(373 224) rotate(-8)"><use href="#wide"/><text x="48" y="22">Shift</text></g>
+ <g color="#fff5df" opacity=".43" transform="translate(45 350) rotate(7)"><use href="#wide"/><text x="48" y="22">Space</text></g>
+ <g color="#76532d" opacity=".46" transform="translate(248 365) rotate(-9)"><use href="#key"/><text x="27" y="22">Ctrl</text><text x="61" y="23">+</text><g transform="translate(70 0)"><use href="#key"/><text x="27" y="22">S</text></g></g>
+ <g color="#fff5df" opacity=".42" transform="translate(435 345) rotate(13)"><use href="#key"/><text x="27" y="22">Tab</text></g>
 </g>
-<g fill="none" stroke="#a4d8cb" stroke-width="1.8" opacity=".35" stroke-linecap="round"><path d="M113 196l3 6 6 3-6 2-3 7-2-7-7-2 7-3zM347 290l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM142 406l2 4 5 2-5 2-2 4-2-4-5-2 5-2z"/></g>
+<g fill="none" stroke="#876440" stroke-width="1.8" opacity=".35" stroke-linecap="round"><path d="M113 196l3 6 6 3-6 2-3 7-2-7-7-2 7-3zM347 290l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM142 406l2 4 5 2-5 2-2 4-2-4-5-2 5-2z"/></g>
 </svg>
 
